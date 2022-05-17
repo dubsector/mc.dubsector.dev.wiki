@@ -37,6 +37,9 @@
 `/mcstats` View your stats.
 <br>
 <br>
+`/mcrank` View your rank position for each skill.
+<br>
+<br>
 `/[skill name]` View detailed information about a skill.
 
 ***
