@@ -29,6 +29,18 @@
 `/rtp` Randomly teleport!
 
 ***
+### mcMMO
+
+`/mctop` Displays leaderboard.
+<br>
+<br>
+`/mcstats` View your stats.
+<br>
+<br>
+`/[skill name]` View detailed information about a skill.
+
+***
+
 ### ImageOnMap
 `/tomap [url]`
 <br>
